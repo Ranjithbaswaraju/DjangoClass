@@ -1,15 +1,17 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
+{% extends "base.html" %}
+{% block start %}
+    <h1>This is Index Page</h1>
+
+    <a href="/contact/">Contact</a>
+
+    |
+
+    <a href="/about/">About</a>
+
+
     <h1>Hello Baswaraju Ranjith</h1>
     <h3>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus, voluptatum? Quo nobis necessitatibus exercitationem rerum vitae consequatur ratione harum ex, quidem dolores voluptatibus adipisci a unde sunt non sequi maxime.</h3>
     <script>
         console.log("Hello Djange")
     </script>
-</body>
-</html>
+{% endblock %}

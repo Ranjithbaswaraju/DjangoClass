@@ -97,7 +97,7 @@ def table_data(request):
         "address": "Mysuru"
     }
 ]
-    return render(request,"ranjith.html",context={'people':people})
+    return render(request,"home/ranjith.html",context={'people':people})
 # TRUCATECHAR EXAMPLE
 
 from django.shortcuts import render
@@ -106,3 +106,16 @@ def truncate_example(request):
     text= "Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus ut deleniti vero distinctio enim aspernatur ab, labore modi magni in recusandae quas reiciendis, sapiente, sunt at eveniet tempore voluptatum eligendi!"
     vegetables=['Pumpkin','Tomato','Potatoe']
     return render(request, "ranjith.html",{"text":text,'vegetables':vegetables});
+
+
+def about(request):
+    context={'page':'About Page'}
+    return render(request,"home/about.html",context)
+
+def contact(request):
+    context={'page':'Contact Page'}
+    return render(request,"home/contact.html",context)
+
+def home(request):
+    context={'page':'Home Page'}
+    return render(request,"home/index.html",context)
