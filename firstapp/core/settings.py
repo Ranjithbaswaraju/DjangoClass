@@ -41,8 +41,8 @@ INSTALLED_APPS = [
 ]
 
 EXTERNAL_APPS=[
-    'Home',
-    'Accounts',
+    'home',
+    'accounts',
 ]
 
 INSTALLED_APPS+=EXTERNAL_APPS
@@ -57,7 +57,7 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
 
-ROOT_URLCONF = 'firstapp.urls'
+ROOT_URLCONF = 'core.urls'
 
 TEMPLATES = [
     {
@@ -74,7 +74,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'firstapp.wsgi.application'
+WSGI_APPLICATION = 'core.wsgi.application'
 
 
 # Database

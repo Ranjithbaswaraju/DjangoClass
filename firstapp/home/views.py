@@ -33,3 +33,76 @@ def home(request):
     return render(request,"ranjith.html",data)
 def success_page(request):
     return render(request,"index.html")
+
+def table_data(request):
+    people = [
+    {
+        "name": "Ravi Kumar",
+        "age": 24,
+        "sex": "Male",
+        "address": "Hyderabad"
+    },
+    {
+        "name": "Priya Sharma",
+        "age": 12,
+        "sex": "Female",
+        "address": "Bengaluru"
+    },
+    {
+        "name": "Rahul Verma",
+        "age": 28,
+        "sex": "Male",
+        "address": "Chennai"
+    },
+    {
+        "name": "Anjali Gupta",
+        "age": 23,
+        "sex": "Female",
+        "address": "Pune"
+    },
+    {
+        "name": "Kiran Rao",
+        "age": 26,
+        "sex": "Male",
+        "address": "Vijayawada"
+    },
+    {
+        "name": "Meera Nair",
+        "age": 25,
+        "sex": "Female",
+        "address": "Kochi"
+    },
+    {
+        "name": "Vikram Singh",
+        "age": 30,
+        "sex": "Male",
+        "address": "Delhi"
+    },
+    {
+        "name": "Sneha Patel",
+        "age": 27,
+        "sex": "Female",
+        "address": "Mumbai"
+    },
+    {
+        "name": "Arjun Reddy",
+        "age": 29,
+        "sex": "Male",
+        "address": "Hyderabad"
+    },
+    {
+        "name": "Pooja Reddy",
+        "age": 24,
+        "sex": "Female",
+        "address": "Mysuru"
+    }
+]
+    return render(request,"ranjith.html",context={'people':people})
+# TRUCATECHAR EXAMPLE
+
+from django.shortcuts import render
+
+def truncate_example(request):
+    text= "Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus ut deleniti vero distinctio enim aspernatur ab, labore modi magni in recusandae quas reiciendis, sapiente, sunt at eveniet tempore voluptatum eligendi!"
+    vegetables=['Pumpkin','Tomato','Potatoe']
+    return render(request, "ranjith.html",{"text":text,'vegetables':vegetables});

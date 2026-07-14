@@ -17,10 +17,12 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path
 
-from Home.views import home,success_page
+from home.views import home,success_page,table_data,truncate_example
 
 urlpatterns = [
     path('',home,name="home"),
     path('success-page/',success_page,name="success_page"),
+    path('table-data/',table_data,name="table_data"),
+    path('truncate-data/',truncate_example,name="truncate_example"),
     path('admin/', admin.site.urls),
 ]
